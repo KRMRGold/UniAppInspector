@@ -8,6 +8,7 @@ Exploratory design and reference-example setup; no verified runtime implementati
 
 - [Canonical design](Design.md)
 - [Library preview reference](examples/library-preview/README.md)
+- [HTML/CSS inspector playground](examples/html-playground/playground.html) — historical standalone experiment; element selection, CSS discovery, Tweakpane controls and HTML export. Download and open locally with trusted sample HTML only. Uses an external CDN for Tweakpane; not security-audited or runtime-verified. Optional reference, not a production dependency.
 - [Working agreement](Working-Agreement.md)
 - [Reusable integration guidance](https://github.com/KRMRGold/Meta-Modules/blob/main/modules/application-property-inspector.md)
 
