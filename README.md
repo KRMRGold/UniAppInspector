@@ -30,4 +30,4 @@ First milestone: a controlled browser example based on the KMwebsite library pre
 
 ## License
 
-The original project material is licensed under [CC BY-NC-SA 4.0](LICENSE). Noncommercial use and adaptation are welcome under its terms; commercial use requires separate permission. Third-party components retain their own licenses.
+The original project material, including design documentation and reference implementations, is licensed under the [MIT License](LICENSE) to the extent the relevant rights are held. Use, modification, redistribution and commercial integration are welcome under its terms. Third-party components retain their own licenses.
