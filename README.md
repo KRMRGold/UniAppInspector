@@ -17,6 +17,7 @@ UniAppInspector is an experimental exploration of software inspectability and us
 
 - [Canonical design](Design.md)
 - [Library preview reference](examples/library-preview/README.md)
+- [Chess: The Infinity preview reference](examples/chess-preview/README.md) — live detail-page layout and appearance controls.
 - [HTML/CSS inspector playground](examples/html-playground/playground.html) — historical standalone experiment; element selection, CSS discovery, Tweakpane controls and HTML export. Download and open locally with trusted sample HTML only. Uses an external CDN for Tweakpane; not security-audited or runtime-verified. Optional reference, not a production dependency.
 - [Working agreement](Working-Agreement.md)
 - [Reusable integration guidance](https://github.com/KRMRGold/MetaModules/blob/main/modules/application-property-inspector.md)
